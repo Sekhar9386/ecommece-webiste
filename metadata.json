@@ -1,0 +1,9 @@
+
+{
+  "name": "EzMart AI Dashboard",
+  "description": "Premium e-commerce analytics with AI business intelligence and human-centric design.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
